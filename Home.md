@@ -14,6 +14,7 @@ O SIEPAndemia é destinado aos professores do estado de Pernambuco que desejam p
 * Feche todas as abas do Chrome relacionadas ao SIEPE.
 * Antes de instalar o SIEPAndemia, é necessário habilitar o Modo de desenvolvedor de extensão do Google Chrome, para isso abra o navegador de internet Google Chrome e acesse o seguinte URL: `chrome://extensions/`
 * Habilite o modo desenvolvedor conforme a imagem abaixo
+
 ![](https://github.com/firminoveras/SIEPandemia-Chrome-Extension/blob/master/wiki/wiki01.png)
 * Clique no botão **Carregar sem compactação**
 * Com a janela de seleção de arquivos, selecione e abra a pasta que você extraiu os arquivos na Etapa 01 e confirme.
